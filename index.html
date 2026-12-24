@@ -52,5 +52,5 @@ h1{font-size:26px;margin:8px 0 6px}.guide{font-size:14px;color:#7a5a12;margin:0 
 <span class="tx"><b>8. 우리집만 이래요? 화장실 곰팡이 닦아도 또 생겨요</b><small>청소연구소 곰팡이제거제 400ml 👉 클릭해서 보기</small></span><span class="arr">›</span></a>
 <p class="foot">쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
 </div><script>
-document.getElementById('q').addEventListener('input',function(){var v=this.value.trim();document.querySelectorAll('.item').forEach(function(el){el.classList.toggle('hide',!!v&&el.dataset.search.indexOf(v)<0)})});
+document.getElementById('q').addEventListener('input',function(){var v=this.value.trim();document.querySelectorAll('.item[data-search]').forEach(function(el){el.classList.toggle('hide',!!v&&el.dataset.search.indexOf(v)<0)})});
 </script></body></html>
